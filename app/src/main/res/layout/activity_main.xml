@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent" android:fitsSystemWindows="true">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="vertical" android:padding="24dp">
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:text="@string/app_name" android:textSize="28sp" android:textStyle="bold" />
+
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginTop="28dp" android:text="Dịch từ" android:labelFor="@+id/source" />
+        <Spinner android:id="@id/source" android:layout_width="match_parent" android:layout_height="56dp" />
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginTop="8dp" android:text="Dịch sang" android:labelFor="@+id/target" />
+        <Spinner android:id="@id/target" android:layout_width="match_parent" android:layout_height="56dp" />
+
+        <TextView android:id="@+id/modelStatus" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginTop="20dp" android:accessibilityLiveRegion="polite" />
+        <Button android:id="@+id/download" android:layout_width="match_parent" android:layout_height="56dp"
+            android:text="Tải gói ngôn ngữ" />
+
+        <TextView android:id="@+id/serviceStatus" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginTop="20dp" />
+        <Button android:id="@+id/enable" android:layout_width="match_parent" android:layout_height="56dp"
+            android:text="Mở cài đặt Trợ năng" />
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8dp"
+            android:text="Nếu máy báo cài đặt bị hạn chế: mở Thông tin ứng dụng, bấm ⋮ ở góc trên, chọn Cho phép cài đặt bị hạn chế rồi thử lại." />
+        <Button android:id="@+id/appInfo" android:layout_width="match_parent" android:layout_height="56dp"
+            android:text="Mở Thông tin ứng dụng" />
+
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="28dp"
+            android:lineSpacingMultiplier="1.2"
+            android:text="Cách dùng: mở trang hoặc ứng dụng cần đọc rồi chạm nút tròn “Dịch”. Chạm lần nữa để tắt, kéo để dời chỗ, giữ lâu để quay lại đây." />
+    </LinearLayout>
+</ScrollView>

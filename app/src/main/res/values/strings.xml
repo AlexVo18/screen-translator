@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">Dịch Màn Hình</string>
+    <string name="service_description">Chụp màn hình, nhận diện chữ và vẽ bản dịch đè lên ứng dụng bạn đang xem. Việc nhận diện và dịch chạy trên máy; ảnh màn hình không được lưu và không được gửi đi.</string>
+</resources>
